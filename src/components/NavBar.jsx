@@ -29,7 +29,7 @@ export function NavBar() {
               <div 
                 key={item.name} 
                 className="group flex flex-row-reverse items-center gap-3 transition-all duration-300 ease-in-out cursor-pointer text-white">
-                  <div className="min-w-[26px] text-center text-2xl sm:text-4xl">
+                  <div className="min-w-[26px] text-center text-2xl sm:text-4xl hover:text-[#ffa2a0] duration-250">
                     {item.icon}
                   </div>
                 <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 font-jersey">

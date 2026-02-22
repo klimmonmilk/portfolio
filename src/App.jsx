@@ -19,8 +19,8 @@ export default function App() {
             <p className="sm:text-3xl text-l text-[#e6d3d2]">Welcome everyone! My name is</p>
             <p className="text-4xl sm:text-8xl">Sirada Choolek</p>
             <p className="text-xl sm:text-4xl pt-2 pl-7 sm:pl-10 text-[#ffa2a0] flex">Software Developer
-              <a href="https://github.com/klimmonmilk" target="_blank"><FaGithub className="ml-4 hover:text-white cursor-pointer" /></a> 
-              <a href="https://www.linkedin.com/in/siradachoo" target="_blank"><FaLinkedin className="ml-4 hover:text-white cursor-pointer" /></a>
+              <a href="https://github.com/klimmonmilk" target="_blank"><FaGithub className="ml-4 hover:text-white cursor-pointer duration-500" /></a> 
+              <a href="https://www.linkedin.com/in/siradachoo" target="_blank"><FaLinkedin className="ml-4 hover:text-white cursor-pointer duration-500" /></a>
             </p>
           </div>
         </section>
