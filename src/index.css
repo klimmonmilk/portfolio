@@ -1,1 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+20&display=swap');
 @import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-jersey: "Jersey 20", sans-serif;
+  }
+}
+
+@utility font-jersey {
+  font-family: var(--font-jersey);
+}
